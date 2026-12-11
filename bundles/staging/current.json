@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "id": "2026-12-04T17-17-27Z",
+  "id": "2026-12-11T03-41-27Z",
   "environment": "staging",
   "source": "dev",
   "rollback_of": null,
-  "created_at": "2026-12-04T17:17:27Z",
-  "created_by": "unknown",
+  "created_at": "2026-12-11T03:41:27Z",
+  "created_by": "rpiaggio",
   "migrations": {
-    "odb": 1446,
+    "odb": 1466,
     "sso": 7,
     "resource": 0,
     "user_prefs": 1795370500124
@@ -15,77 +15,77 @@
   "systems": {
     "Sso": {
       "repo": "gemini-hlsw/lucuma-odb",
-      "sha": "60962e9c920d0e45abf3f7725141a8e5b715eb94",
+      "sha": "d8bf84a61533eba2e89da660fa0472288b6211b3",
       "changed": true,
       "heroku_app": "lucuma-sso-staging",
       "docker_image_shas": {
-        "web": "sha256:e7a1917396c9edd70169432b3c0f29f2917711c3204dc52bc4241a44f8ca1a61"
+        "web": "sha256:3debc499e94c6a0b742f116a5277945e6473e2a0b8acad8edb04d87554956b17"
       },
-      "backup": "b105"
+      "backup": "b106"
     },
     "Itc": {
       "repo": "gemini-hlsw/lucuma-odb",
-      "sha": "60962e9c920d0e45abf3f7725141a8e5b715eb94",
+      "sha": "d8bf84a61533eba2e89da660fa0472288b6211b3",
       "changed": true,
       "heroku_app": "itc-staging",
       "docker_image_shas": {
-        "web": "sha256:d8207f6652ba45da0cd0c2f663b61d4737959d9b6d8bbda52af1b740f48d9baa"
+        "web": "sha256:8eee632c9f4693077db3e12a6b514fdc4e59f636134336360c242787b499cbc2"
       }
     },
     "Odb": {
       "repo": "gemini-hlsw/lucuma-odb",
-      "sha": "60962e9c920d0e45abf3f7725141a8e5b715eb94",
+      "sha": "d8bf84a61533eba2e89da660fa0472288b6211b3",
       "changed": true,
       "heroku_app": "lucuma-postgres-odb-staging",
       "docker_image_shas": {
-        "web": "sha256:d32cff775ba8993467778d21d3f6d6577e0ff3ec4d4d07211bfe4a275c9bf1ce",
-        "calibration": "sha256:d25f368b141bfccaf333fb4283c35a43ef83d2ff504eff0c0483d38d16b90f42",
-        "obscalc": "sha256:d7db59cc9dd3dde95d842a980892b57729669fce8f0b860b09d5dc6b4b5ac05f",
-        "pdfsummary": "sha256:27bb60fb8ba55c4ee398f0e6e962cca14dabb42d7a63acf9a4a53d2214f4953c"
+        "web": "sha256:549d27d70cd4b8c6183fd28199e9456d8651bbf74c1d300433862355ab68fb2c",
+        "calibration": "sha256:b76c546cfbf0aa0e25f195484b6348470e499d05e06c912e7548a5319757ab9b",
+        "obscalc": "sha256:1677e71ae297dd6aa48f5c22c57afe2a54a0bb836a54599efc12cd63b91ab310",
+        "pdfsummary": "sha256:fae9fcbf9f28199347e524a119ee1af38b8400f163037d354c474c5ad48ccf1b"
       },
-      "backup": "b1296"
+      "backup": "b1359"
     },
     "Resource": {
       "repo": "gemini-hlsw/lucuma-odb",
-      "sha": "60962e9c920d0e45abf3f7725141a8e5b715eb94",
+      "sha": "d8bf84a61533eba2e89da660fa0472288b6211b3",
       "changed": true,
       "heroku_app": "lucuma-resource-staging",
       "docker_image_shas": {
-        "web": "sha256:98fe7ca404541f2fa2206c4c03584d14af4740b071cbcf06e84d142c6b3dd883"
+        "web": "sha256:6609bfa793fbeb32379913c2fed811afeebc139552cf0042f548f2b142662a23"
       }
     },
     "Explore": {
       "repo": "gemini-hlsw/lucuma-apps",
-      "sha": "906b85852e7924a3ff68fc6c48ac85f5746ef186",
+      "sha": "079756d5f2d2f3b04d6017d941fb90ce221db83c",
       "changed": true,
       "s3_bucket": "gemini-edu-explore-test",
       "cloudfront_distribution": "E2E5A5UYD8VLF7",
-      "s3_build": "906b85852e7924a3ff68fc6c48ac85f5746ef186"
+      "s3_build": "079756d5f2d2f3b04d6017d941fb90ce221db83c"
     },
     "ResourceUi": {
       "repo": "gemini-hlsw/lucuma-ts",
-      "sha": "0014a6273da170a29b8a36887f799d8a63113c52",
+      "sha": "b5694e9730e19230270571bf7119537d22e58fc1",
       "changed": true,
       "firebase_site": "resource-ae0b7-staging",
-      "firebase_version": "a083fff7bb6a3bf1"
+      "firebase_version": "b6976077bb4dfb9b"
     },
     "AdminUi": {
       "repo": "gemini-hlsw/lucuma-ts",
-      "sha": "0014a6273da170a29b8a36887f799d8a63113c52",
+      "sha": "b5694e9730e19230270571bf7119537d22e58fc1",
       "changed": true,
       "firebase_site": "admin-679f7-staging",
-      "firebase_version": "5e5e53bf43b0a252"
+      "firebase_version": "ae9af8d03531da3d"
     },
     "Observe": {
       "repo": "gemini-hlsw/lucuma-apps",
-      "sha": "906b85852e7924a3ff68fc6c48ac85f5746ef186",
+      "sha": "079756d5f2d2f3b04d6017d941fb90ce221db83c",
       "changed": true,
-      "docker_tag": "20261204-906b8585"
+      "docker_tag": "20261211-079756d5"
     },
     "Navigate": {
       "repo": "gemini-hlsw/lucuma-ts",
       "sha": "6ca8f4f84e3e0dda268e9b3801cf4ba186300180",
-      "changed": true,
+      "changed": false,
       "docker_tag": "v0.16.29"
     }
   }
